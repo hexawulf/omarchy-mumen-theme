@@ -1,0 +1,35 @@
+# Mumen (無面): 0xWulf Canonical Porcelain-Teal Light Theme for Ghostty
+# Built on the canonical 0xWulf teal palette (#14B8A6 / #0D9488 / #0F766E / #99F6E4 / #134E4A)
+# on an airy porcelain-mist canvas matching the Taipei morning sky of backgrounds/1-mumen.jpg.
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/Mumen ~/.config/ghostty/themes/Mumen
+#
+# Activate in ~/.config/ghostty/config:
+#   theme = Mumen
+
+background = #F0F8F7
+foreground = #0B1313
+cursor-color = #0D9488
+cursor-text = #F0FDFA
+selection-background = #99F6E4
+selection-foreground = #0B1313
+
+# ANSI palette (canonical 0xWulf light-mode teal tokens + 80s cel-art ink contrast)
+palette = 0=#0B1313
+palette = 1=#BE3A52
+palette = 2=#177A5E
+palette = 3=#9A6208
+palette = 4=#1D609E
+palette = 5=#6E3BC4
+palette = 6=#0F766E
+palette = 7=#3E6361
+palette = 8=#134E4A
+palette = 9=#D44B64
+palette = 10=#138F6E
+palette = 11=#B8740E
+palette = 12=#2574BD
+palette = 13=#8552DB
+palette = 14=#0D9488
+palette = 15=#5E8280

@@ -1,0 +1,45 @@
+# mumen (無面 — 無面の観測者, Mumen no Kansokusha: "The Faceless Observer")
+# Airy 0xWulf canonical teal light theme built around backgrounds/1-mumen.jpg:
+# porcelain-white ceramic faceplate, weathered sea-teal pilot jacket, and misty Taipei 101 horizon.
+mode = "light"
+
+accent = "#0f766e"
+selection = "#99f6e4"
+selection_foreground = "#0b1313"
+muted = "#3e6361"
+
+# Active border: canonical 0xWulf teal gradient (#14B8A6 -> #0D9488).
+# Inactive border: soft misty girder slate.
+hyprland_active_border = "rgba(14b8a6ee) rgba(0d9488ee) 45deg"
+hyprland_inactive_border = "rgba(95b8b5cc)"
+
+background = "#f0f8f7"
+dark_background = "#e2f2f0"
+darker_background = "#cde7e4"
+lighter_background = "#f7fcfb"
+
+foreground = "#0b1313"
+dark_foreground = "#3e6361"
+light_foreground = "#134e4a"
+bright_foreground = "#040808"
+
+red = "#be3a52"
+yellow = "#9a6208"
+orange = "#b45309"
+green = "#177a5e"
+cyan = "#0f766e"
+blue = "#1d609e"
+magenta = "#6e3bc4"
+brown = "#7c4a2d"
+
+bright_red = "#d44b64"
+bright_yellow = "#b8740e"
+bright_green = "#138f6e"
+bright_cyan = "#0d9488"
+bright_blue = "#2574bd"
+bright_magenta = "#8552db"
+
+# Canonical 0xWulf light-mode brand teal for Omarchy app icons and splash.
+icon_mark = "#0d9488"
+splash_accent = "#0f766e"
+splash_foreground = "#0b1313"
