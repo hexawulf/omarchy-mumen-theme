@@ -2,7 +2,7 @@
 
 > "The Faceless Observer." A light desktop theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal palette above a misty Taipei morning.
 
-![mumen concept artwork](previews/concept.jpg)
+![mumen live desktop](previews/desktop.jpg)
 
 ## The story of *Mumen no Kansokusha*
 
@@ -18,9 +18,9 @@ That quiet vantage point is **無面の観測者 (*Mumen no Kansokusha*)**, the 
 
 ## Previews
 
-| Concept banner (`無面の観測者`) | Palette and contrast preview (`omarchy agent look`) |
-|---|---|
-| ![mumen concept banner](previews/concept.jpg) | ![mumen palette preview](previews/palette.png) |
+| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Concept banner (`無面の観測者`) | Palette and contrast preview (`omarchy agent look`) |
+|---|---|---|
+| ![mumen live desktop](previews/desktop.jpg) | ![mumen concept banner](previews/concept.jpg) | ![mumen palette preview](previews/palette.png) |
 
 ### Boot and theme-switch intro
 
@@ -146,7 +146,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mumen.jpg`: Clean 2720x1530 wallpaper with the faceless observer and Taipei 101.
 - `backgrounds/intros/1-mumen.mp4`: 5.2-second Taipei morning mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
-- `preview.png` and `previews/`: Palette preview, concept artwork banner (`無面の観測者`), and looping WebP intro preview.
+- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, concept artwork banner (`無面の観測者`), and looping WebP intro preview.
 
 ---
 
