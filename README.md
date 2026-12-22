@@ -89,6 +89,35 @@ theme = Mumen
 
 If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line or map `mumen` inside an Omarchy `theme-set` hook. Reload open Ghostty windows with `omarchy-restart-terminal`.
 
+### 4. Optional Fastfetch theme
+
+[`extras/fastfetch/`](extras/fastfetch) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the faceless observer on the girder and Taipei 101 in the mist. The text colors come from the Ghostty theme in this repository.
+
+![Mumen Fastfetch theme in Ghostty](previews/fastfetch.png)
+
+An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-mumen-theme.git
+mkdir -p ~/.config/fastfetch/themes/mumen
+cp omarchy-mumen-theme/extras/fastfetch/{config.jsonc,logo.txt} ~/.config/fastfetch/themes/mumen/
+```
+
+Show it once without changing your setup:
+
+```bash
+fastfetch -c ~/.config/fastfetch/themes/mumen/config.jsonc
+```
+
+To make it the default, save a copy of your current config and link the new one:
+
+```bash
+[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
+ln -s ~/.config/fastfetch/themes/mumen/config.jsonc ~/.config/fastfetch/config.jsonc
+```
+
+If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds these files and switches to them when you select the theme.
+
 ---
 
 ## Canonical 0xWulf teal palette (light mode)
@@ -143,6 +172,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `shell.toml`: Omarchy Shell surface overrides for the frosted `#E2F2F0` top bar (`0.85` alpha), `#14B8A6` notification borders, `#0D9488` focus rings, and `#99F6E4` launcher selections.
 - `btop.theme`: Light porcelain-teal system monitor palette for CPU, memory, network, and disk graphs.
 - `extras/ghostty/Mumen`: Standalone porcelain-teal light theme for Ghostty.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mumen.jpg`: Clean 2720x1530 wallpaper with the faceless observer and Taipei 101.
 - `backgrounds/intros/1-mumen.mp4`: 5.2-second Taipei morning mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
