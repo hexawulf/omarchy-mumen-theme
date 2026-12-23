@@ -24,11 +24,9 @@ That quiet vantage point is **無面の観測者 (*Mumen no Kansokusha*)**, the 
 
 ### Boot and theme-switch intro
 
-The looping preview below shows the intro made for this theme. Morning haze drifts across the Taipei basin and clears onto Taipei 101 and the static wallpaper.
+Omarchy 4.5 and newer play [`backgrounds/intros/1-mumen.mp4`](backgrounds/intros/1-mumen.mp4) automatically at login or when you switch to **mumen**. Morning haze drifts across the Taipei basin and clears onto Taipei 101 and the static wallpaper. Select the preview below for the full 2560x1440 video.
 
-The repository does not include the full video. Omarchy 4.5 and newer can play an intro at login and when you switch themes. To use your own clip, save it as `backgrounds/intros/1-mumen.mp4` in the theme folder.
-
-![mumen Taipei morning intro preview](previews/intro-mumen.webp)
+[![mumen Taipei morning intro preview](previews/intro-mumen.webp)](backgrounds/intros/1-mumen.mp4)
 
 ---
 
@@ -178,6 +176,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mumen.jpg`: Clean 2720x1530 wallpaper with the faceless observer and Taipei 101.
+- `backgrounds/intros/1-mumen.mp4`: 5.2-second Taipei morning mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
 - `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, concept artwork banner (`無面の観測者`), and looping WebP intro preview.
 
 ---
