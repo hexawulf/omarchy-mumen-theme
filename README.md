@@ -4,6 +4,8 @@
 
 A light porcelain-teal theme for [Omarchy](https://omarchy.org/) 4.6. A faceless android watches the morning mist over Taipei.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/mumen)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-0D9488?style=flat-square&labelColor=E2F2F0)](https://omarchy.org/)
 [![Mode Light](https://img.shields.io/badge/Mode-Light-0F766E?style=flat-square&labelColor=E2F2F0)](#color-palette)
 [![Ghostty Theme](https://img.shields.io/badge/Ghostty-Theme-2D7B3E?style=flat-square&labelColor=E2F2F0)](#ghostty-theme)
