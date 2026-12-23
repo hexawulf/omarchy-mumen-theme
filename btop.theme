@@ -33,15 +33,15 @@ theme[proc_misc]="#0d9488"
 
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#0f766e"
-theme[mem_box]="#177a5e"
+theme[mem_box]="#2d7b3e"
 theme[net_box]="#1d609e"
 theme[proc_box]="#0d9488"
 
 # Box divider line and small boxes line color
 theme[div_line]="#95b8b5"
 
-# Temperature graph color (Emerald -> Warm Ochre -> Crimson)
-theme[temp_start]="#177a5e"
+# Temperature graph color (Camphor Green -> Warm Ochre -> Crimson)
+theme[temp_start]="#2d7b3e"
 theme[temp_mid]="#b45309"
 theme[temp_end]="#be3a52"
 
@@ -53,7 +53,7 @@ theme[cpu_end]="#1d609e"
 # Mem/Disk free meter
 theme[free_start]="#14b8a6"
 theme[free_mid]="#0d9488"
-theme[free_end]="#177a5e"
+theme[free_end]="#2d7b3e"
 
 # Mem/Disk cached meter
 theme[cached_start]="#1d609e"
@@ -76,7 +76,7 @@ theme[download_mid]="#0d9488"
 theme[download_end]="#1d609e"
 
 # Upload graph colors
-theme[upload_start]="#177a5e"
+theme[upload_start]="#2d7b3e"
 theme[upload_mid]="#b45309"
 theme[upload_end]="#be3a52"
 
