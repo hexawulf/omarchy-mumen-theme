@@ -1,8 +1,19 @@
-# mumen: 無面 (*Mumen no Kansokusha*)
+<div align="center">
 
-> "The Faceless Observer." A light desktop theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal palette above a misty Taipei morning.
+# Mumen (無面)
 
-![mumen live desktop](previews/desktop.jpg)
+A light porcelain-teal theme for [Omarchy](https://omarchy.org/) 4.6. A faceless android watches the morning mist over Taipei.
+
+[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-0D9488?style=flat-square&labelColor=E2F2F0)](https://omarchy.org/)
+[![Mode Light](https://img.shields.io/badge/Mode-Light-0F766E?style=flat-square&labelColor=E2F2F0)](#color-palette)
+[![Ghostty Theme](https://img.shields.io/badge/Ghostty-Theme-2D7B3E?style=flat-square&labelColor=E2F2F0)](#ghostty-theme)
+[![Fastfetch Pixel Art](https://img.shields.io/badge/Fastfetch-Pixel%20Art-B45309?style=flat-square&labelColor=E2F2F0)](#fastfetch-theme)
+[![Intro Morning Mist](https://img.shields.io/badge/Intro-Morning%20Mist-1D609E?style=flat-square&labelColor=E2F2F0)](#intro)
+[![License MIT](https://img.shields.io/badge/License-MIT-6E3BC4?style=flat-square&labelColor=E2F2F0)](LICENSE)
+
+</div>
+
+![Mumen desktop with Neovim, btop and Fastfetch beside the faceless observer](previews/desktop.jpg)
 
 ## The story of *Mumen no Kansokusha*
 
@@ -12,117 +23,29 @@ Across the basin, Taipei 101 rises out of low seafoam mist while the city wakes 
 
 That quiet vantage point is **無面の観測者 (*Mumen no Kansokusha*)**, the faceless observer over Taipei.
 
-**mumen** brings that clear, decluttered morning light to your desktop. Porcelain mist-teal surfaces (`#F0F8F7` and `#E2F2F0`) keep long work sessions calm. Sharp manga-ink text (`#0B1313`) holds crisp contrast, while canonical 0xWulf teal borders (`#14B8A6` to `#0D9488`) and mint selections (`#99F6E4`) mark focus.
+**Mumen** brings that clear, decluttered morning light to your desktop. Porcelain mist-teal surfaces (`#F0F8F7` and `#E2F2F0`) keep long work sessions calm. Sharp manga-ink text (`#0B1313`) holds crisp contrast, while canonical 0xWulf teal borders (`#14B8A6` to `#0D9488`) and mint selections (`#99F6E4`) mark focus.
 
----
+## Gallery
 
-## Previews
+| Neovim, ANSI colors and btop | Omarchy menu and notification |
+|---|---|
+| ![Tiled Neovim, ANSI color test and btop](previews/tiled.jpg) | ![Omarchy menu and a notification](previews/menu.jpg) |
 
-| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Concept banner (`無面の観測者`) | Palette and contrast preview (`omarchy agent look`) |
-|---|---|---|
-| ![mumen live desktop](previews/desktop.jpg) | ![mumen concept banner](previews/concept.jpg) | ![mumen palette preview](previews/palette.png) |
+![Mumen title artwork](previews/concept.jpg)
 
-### Boot and theme-switch intro
+### Intro
 
-Omarchy 4.5 and newer play [`backgrounds/intros/1-mumen.mp4`](backgrounds/intros/1-mumen.mp4) automatically at login or when you switch to **mumen**. Morning haze drifts across the Taipei basin and clears onto Taipei 101 and the static wallpaper. Select the preview below for the full 2560x1440 video.
+[![Mumen Taipei morning intro preview](previews/intro-mumen.webp)](backgrounds/intros/1-mumen.mp4)
 
-[![mumen Taipei morning intro preview](previews/intro-mumen.webp)](backgrounds/intros/1-mumen.mp4)
+### Palette
 
----
+![Palette preview](previews/palette.png)
 
-## Installation and activation
+## Color palette
 
-### 1. Install and activate the theme
+The teals are the canonical 0xWulf colors: `#14B8A6`, `#0D9488`, `#0F766E`, `#99F6E4` and `#134E4A`. The surfaces come from the porcelain sky and the haze around Taipei 101 in the wallpaper. Main text reaches 17.44:1 contrast on the background. Every normal ANSI color passes the WCAG AA limit of 4.5:1.
 
-```bash
-omarchy theme install https://github.com/hexawulf/omarchy-mumen-theme.git
-omarchy theme set mumen
-```
-
-You can also install from the Omarchy menu. Open **Install > Style > Theme**, paste the repository URL, and choose **Mumen** under **Style > Theme** (`Super + Ctrl + Shift + Space`).
-
-### 2. Optional Hyprland window metrics
-
-For security, `omarchy theme install` ignores `.lua` files from cloned repositories. Omarchy still applies active and inactive window border colors (`#14B8A6` to `#0D9488`, inactive `#95B8B5`) directly from `colors.toml`. To add `10px` rounded corners, airy gaps, and soft light-mode shadows, put this block in `~/.config/hypr/looknfeel.lua`:
-
-```lua
-hl.config({
-  general = {
-    gaps_in = 6,
-    gaps_out = 12,
-  },
-  decoration = {
-    rounding = 10,
-    shadow = {
-      enabled = true,
-      range = 20,
-      render_power = 3,
-      color = "rgba(11191926)",
-      color_inactive = "rgba(11191914)",
-    },
-  },
-})
-```
-
-Then reload Hyprland:
-
-```bash
-hyprctl reload && hyprctl configerrors
-```
-
-### 3. Special Ghostty light theme (`Mumen`)
-
-[`extras/ghostty/Mumen`](extras/ghostty/Mumen) is a standalone porcelain-teal light theme for Ghostty. It lives under `extras/ghostty/` so `omarchy theme install` keeps it cleanly with no root terminal-config warnings.
-
-Install it from your local Omarchy theme folder:
-
-```bash
-mkdir -p ~/.config/ghostty/themes
-cp ~/.config/omarchy/themes/mumen/extras/ghostty/Mumen ~/.config/ghostty/themes/Mumen
-```
-
-Then select it in `~/.config/ghostty/config`:
-
-```ini
-theme = Mumen
-```
-
-If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line or map `mumen` inside an Omarchy `theme-set` hook. Reload open Ghostty windows with `omarchy-restart-terminal`.
-
-### 4. Optional Fastfetch theme
-
-[`extras/fastfetch/`](extras/fastfetch) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the faceless observer on the girder and Taipei 101 in the mist. The text colors come from the Ghostty theme in this repository.
-
-![Mumen Fastfetch theme in Ghostty](previews/fastfetch.png)
-
-An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
-
-```bash
-git clone https://github.com/hexawulf/omarchy-mumen-theme.git
-mkdir -p ~/.config/fastfetch/themes/mumen
-cp omarchy-mumen-theme/extras/fastfetch/{config.jsonc,logo.txt} ~/.config/fastfetch/themes/mumen/
-```
-
-Show it once without changing your setup:
-
-```bash
-fastfetch -c ~/.config/fastfetch/themes/mumen/config.jsonc
-```
-
-To make it the default, save a copy of your current config and link the new one:
-
-```bash
-[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
-ln -s ~/.config/fastfetch/themes/mumen/config.jsonc ~/.config/fastfetch/config.jsonc
-```
-
-If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds these files and switches to them when you select the theme.
-
----
-
-## Canonical 0xWulf teal palette (light mode)
-
-Every surface, ink, and accent pairs the canonical 0xWulf teal standard (`#14B8A6`, `#0D9488`, `#0F766E`, `#99F6E4`, `#134E4A`) with the porcelain-white sky and Taipei 101 haze of `backgrounds/1-mumen.jpg`. Primary text (`#0B1313`) reaches 17.44:1 WCAG contrast on `#F0F8F7`, muted text (`#3E6361`) reaches 6.16:1, and every normal ANSI ink (slots `0` through `7`) clears WCAG AA (4.5:1).
+Green leans toward camphor leaves, so you can tell it from the teal in a diff or a status line. Red is for errors.
 
 ### Base, surfaces, borders, and accents
 
@@ -149,8 +72,8 @@ Every surface, ink, and accent pairs the canonical 0xWulf teal standard (`#14B8A
 | Bright Black (`8`) | Deep teal ink (`teal-900`) | `#134E4A` | `oklch(0.386 0.0590 188.4)` | 8.79:1 |
 | Red (`1`) | Cel crimson | `#BE3A52` | `oklch(0.548 0.1677 14.2)` | 4.97:1 |
 | Bright Red (`9`) | Warm rose | `#D44B64` | `oklch(0.606 0.1722 13.0)` | 3.90:1 |
-| Green (`2`) | Basin emerald | `#177A5E` | `oklch(0.518 0.0976 168.5)` | 4.89:1 |
-| Bright Green (`10`) | Bright jade | `#138F6E` | `oklch(0.580 0.1125 168.6)` | 3.76:1 |
+| Green (`2`) | Camphor green | `#2D7B3E` | `oklch(0.519 0.1209 147.9)` | 4.85:1 |
+| Bright Green (`10`) | Bright camphor green | `#37914B` | `oklch(0.585 0.1351 148.1)` | 3.66:1 |
 | Yellow (`3`) | Weathered ochre | `#9A6208` | `oklch(0.545 0.1154 70.0)` | 4.72:1 |
 | Bright Yellow (`11`) | Girder amber | `#B8740E` | `oklch(0.617 0.1315 68.4)` | 3.51:1 |
 | Blue (`4`) | Overcast sky blue | `#1D609E` | `oklch(0.480 0.1195 250.6)` | 6.05:1 |
@@ -162,26 +85,91 @@ Every surface, ink, and accent pairs the canonical 0xWulf teal standard (`#14B8A
 | White (`7`) | Slate mist | `#3E6361` | `oklch(0.471 0.0425 191.5)` | 6.16:1 |
 | Bright White (`15`) | Pale slate mist | `#5E8280` | `oklch(0.578 0.0361 191.5)` | 3.87:1 |
 
----
+## Installation
 
-## What this theme ships
+### Omarchy
 
-This repository targets Omarchy 4.x and keeps executable files out of the root directory so `omarchy theme install` runs with no warnings.
+```bash
+omarchy theme install https://github.com/hexawulf/omarchy-mumen-theme
+omarchy theme set mumen
+```
 
-- `colors.toml`: Complete canonical teal light palette (`mode = "light"`). Omarchy templates generate configs for Hyprland borders, foot, Ghostty, Alacritty, Kitty, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and Claude/Pi.
-- `shell.toml`: Omarchy Shell surface overrides for the frosted `#E2F2F0` top bar (`0.85` alpha), `#14B8A6` notification borders, `#0D9488` focus rings, and `#99F6E4` launcher selections.
-- `btop.theme`: Light porcelain-teal system monitor palette for CPU, memory, network, and disk graphs.
-- `chromium.theme`: Browser frame color that matches the top bar.
-- `extras/ghostty/Mumen`: Standalone porcelain-teal light theme for Ghostty.
-- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
-- `light.mode`: Light-mode marker file for older Omarchy versions.
-- `backgrounds/1-mumen.jpg`: Clean 2720x1530 wallpaper with the faceless observer and Taipei 101.
-- `backgrounds/intros/1-mumen.mp4`: 5.2-second Taipei morning mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
-- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, concept artwork banner (`無面の観測者`), and looping WebP intro preview.
+You can also open the Omarchy menu, go to **Install > Style > Theme** and paste the repository address.
 
----
+The Ghostty file below needs this full install from GitHub. An install from the Omarchy Marketplace contains only the core theme files, which include the intro.
 
-## Author and license
+### Ghostty theme
 
-Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`).  
+Omarchy already colors Ghostty from this theme. Use this file on a system without Omarchy, or to keep these colors with another theme.
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp ~/.config/omarchy/themes/mumen/extras/ghostty/Mumen ~/.config/ghostty/themes/Mumen
+```
+
+Then add this line to `~/.config/ghostty/config`:
+
+```ini
+theme = Mumen
+```
+
+### Fastfetch theme
+
+![Fastfetch with the pixel-art observer and Taipei 101](previews/fastfetch.png)
+
+The [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) repository has an installer. It adds this layout and an Omarchy hook. Fastfetch then uses the layout while the theme is active and returns to your own layout with other themes. It keeps a copy of your current config as `default.jsonc`.
+
+```bash
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./fastfetch-theme.sh install mumen --dry-run
+./fastfetch-theme.sh install mumen
+```
+
+Run `./fastfetch-theme.sh uninstall mumen` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
+
+### Intro video
+
+The theme includes the intro video. Morning haze drifts across the Taipei basin and clears onto Taipei 101. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
+
+To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
+
+### Optional window style
+
+Omarchy takes the window border colors from this theme. It does not install Lua files from a theme, so rounded corners, gaps and shadows are up to you. For the airy look, add this block to `~/.config/hypr/looknfeel.lua`:
+
+```lua
+hl.config({
+  general = {
+    gaps_in = 6,
+    gaps_out = 12,
+  },
+  decoration = {
+    rounding = 10,
+    shadow = {
+      enabled = true,
+      range = 20,
+      render_power = 3,
+      color = "rgba(11191926)",
+      color_inactive = "rgba(11191914)",
+    },
+  },
+})
+```
+
+## Files
+
+- `colors.toml`: the full palette. Omarchy creates the app colors from it.
+- `shell.toml`: bar, menu, launcher, notification and lock screen colors.
+- `btop.theme`: btop colors that go from teal through ochre to crimson.
+- `chromium.theme`: the browser frame color.
+- `light.mode`: marks the theme as light for older Omarchy versions.
+- `backgrounds/1-mumen.jpg`: the 2720x1530 wallpaper.
+- `backgrounds/intros/1-mumen.mp4`: the 5-second morning mist intro (2560x1440, 24 fps).
+- `extras/ghostty/Mumen`: the standalone Ghostty theme.
+- `extras/fastfetch/`: the pixel-art logo and the layout.
+
+## License
+
+Created by **Erling Wulf Weinreich (0xWulf)**, `dev@0xwulf.dev`.
 Licensed under the [MIT License](LICENSE).
