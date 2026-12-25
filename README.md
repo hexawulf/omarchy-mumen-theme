@@ -130,6 +130,18 @@ cd omarchy-theme-extras
 
 Run `./fastfetch-theme.sh uninstall mumen` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
 
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Mumen compact Fastfetch layout](previews/fastfetch-compact.png)
+
+```bash
+./fastfetch-theme.sh install mumen --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
+
 ### Intro video
 
 The theme includes the intro video. Morning haze drifts across the Taipei basin and clears onto Taipei 101. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
@@ -169,7 +181,7 @@ hl.config({
 - `backgrounds/1-mumen.jpg`: the 2720x1530 wallpaper.
 - `backgrounds/intros/1-mumen.mp4`: the 5-second morning mist intro (2560x1440, 24 fps).
 - `extras/ghostty/Mumen`: the standalone Ghostty theme.
-- `extras/fastfetch/`: the pixel-art logo and the layout.
+- `extras/fastfetch/`: the pixel-art logo and the layout, in full and compact size.
 
 ## License
 
