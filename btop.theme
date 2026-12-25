@@ -2,40 +2,40 @@
 # Pale mist-teal Taipei sky canvas with canonical 0xWulf teal and weathered girder accents.
 
 # Main background
-theme[main_bg]="#f0f8f7"
+theme[main_bg]="#e8f2f1"
 
 # Main text color
-theme[main_fg]="#0b1313"
+theme[main_fg]="#132424"
 
 # Title color for boxes
-theme[title]="#0b1313"
+theme[title]="#132424"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#0f766e"
+theme[hi_fg]="#0b6e66"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#99f6e4"
+theme[selected_bg]="#bedfd9"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#0b1313"
+theme[selected_fg]="#0c1818"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#3e6361"
+theme[inactive_fg]="#3e5c5a"
 
 # Color of text appearing on top of graphs
-theme[graph_text]="#134e4a"
+theme[graph_text]="#1f4745"
 
 # Background color of the percentage meters
-theme[meter_bg]="#e2f2f0"
+theme[meter_bg]="#dae8e7"
 
 # Misc colors for processes box
-theme[proc_misc]="#0d9488"
+theme[proc_misc]="#0b6e66"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#0f766e"
-theme[mem_box]="#2d7b3e"
-theme[net_box]="#1d609e"
-theme[proc_box]="#0d9488"
+theme[cpu_box]="#0b6e66"
+theme[mem_box]="#256c35"
+theme[net_box]="#1a568f"
+theme[proc_box]="#0d897f"
 
 # Box divider line and small boxes line color
 theme[div_line]="#95b8b5"
@@ -85,12 +85,12 @@ theme[process_start]="#14b8a6"
 theme[process_mid]="#0f766e"
 theme[process_end]="#1d609e"
 
-# Graph gradient colors (porcelain mist to deep manga ink)
-theme[gradient_color_0]="#f0f8f7"
-theme[gradient_color_1]="#e2f2f0"
-theme[gradient_color_2]="#cde7e4"
-theme[gradient_color_3]="#3e6361"
-theme[gradient_color_4]="#134e4a"
-theme[gradient_color_5]="#0b1313"
-theme[gradient_color_6]="#0f766e"
+# Graph gradient colors (porcelain mist to deep slate-teal ink)
+theme[gradient_color_0]="#e8f2f1"
+theme[gradient_color_1]="#dae8e7"
+theme[gradient_color_2]="#c5dbd8"
+theme[gradient_color_3]="#3e5c5a"
+theme[gradient_color_4]="#1f4745"
+theme[gradient_color_5]="#132424"
+theme[gradient_color_6]="#0b6e66"
 theme[gradient_color_7]="#14b8a6"

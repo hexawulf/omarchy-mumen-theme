@@ -1,6 +1,6 @@
-# Mumen (無面): 0xWulf Canonical Porcelain-Teal Light Theme for Ghostty
-# Built on the canonical 0xWulf teal palette (#14B8A6 / #0D9488 / #0F766E / #99F6E4 / #134E4A)
-# on an airy porcelain-mist canvas matching the Taipei morning sky of backgrounds/1-mumen.jpg.
+# Mumen (無面): Porcelain-Teal Light Theme for Ghostty
+# Calm Taipei morning-mist canvas (#E8F2F1), deep slate-teal ink (#132424),
+# weathered sea-teal accents (#0B6E66), and soft sea-mist selections (#BEDFD9).
 #
 # Install:
 #   mkdir -p ~/.config/ghostty/themes
@@ -9,27 +9,29 @@
 # Activate in ~/.config/ghostty/config:
 #   theme = Mumen
 
-background = #F0F8F7
-foreground = #0B1313
-cursor-color = #0D9488
-cursor-text = #F0FDFA
-selection-background = #99F6E4
-selection-foreground = #0B1313
+background = #E8F2F1
+foreground = #132424
+cursor-color = #0B6E66
+cursor-text = #F3FAF9
+selection-background = #BEDFD9
+selection-foreground = #0C1818
 
-# ANSI palette (canonical 0xWulf light-mode teal tokens + 80s cel-art ink contrast)
-palette = 0=#0B1313
-palette = 1=#BE3A52
-palette = 2=#2D7B3E
-palette = 3=#9A6208
-palette = 4=#1D609E
-palette = 5=#6E3BC4
-palette = 6=#0F766E
-palette = 7=#3E6361
-palette = 8=#134E4A
-palette = 9=#D44B64
-palette = 10=#37914B
-palette = 11=#B8740E
-palette = 12=#2574BD
-palette = 13=#8552DB
-palette = 14=#0D9488
-palette = 15=#5E8280
+# Normal colors (0-7)
+palette = 0=#132424
+palette = 1=#AE3149
+palette = 2=#256C35
+palette = 3=#845306
+palette = 4=#1A568F
+palette = 5=#6434B3
+palette = 6=#0B6E66
+palette = 7=#DAE8E7
+
+# Bright colors (8-15)
+palette = 8=#3E5C5A
+palette = 9=#C7435C
+palette = 10=#338546
+palette = 11=#9E660F
+palette = 12=#266DB0
+palette = 13=#7B49CC
+palette = 14=#0D897F
+palette = 15=#F3FAF9

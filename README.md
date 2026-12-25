@@ -25,7 +25,7 @@ Across the basin, Taipei 101 rises out of low seafoam mist while the city wakes 
 
 That quiet vantage point is **無面の観測者 (*Mumen no Kansokusha*)**, the faceless observer over Taipei.
 
-**Mumen** brings that clear, decluttered morning light to your desktop. Porcelain mist-teal surfaces (`#F0F8F7` and `#E2F2F0`) keep long work sessions calm. Sharp manga-ink text (`#0B1313`) holds crisp contrast, while canonical 0xWulf teal borders (`#14B8A6` to `#0D9488`) and mint selections (`#99F6E4`) mark focus.
+**Mumen** brings that clear, decluttered morning light to your desktop. Porcelain mist-teal surfaces (`#E8F2F1` and `#DAE8E7`) keep long work sessions calm. Deep slate-teal ink (`#132424`) holds crisp 14.10:1 AAA contrast, while canonical 0xWulf teal borders (`#14B8A6` to `#0D9488`) and soft sea-mist selections (`#BEDFD9`) mark focus.
 
 ## Gallery
 
@@ -45,47 +45,47 @@ That quiet vantage point is **無面の観測者 (*Mumen no Kansokusha*)**, the 
 
 ## Color palette
 
-The teals are the canonical 0xWulf colors: `#14B8A6`, `#0D9488`, `#0F766E`, `#99F6E4` and `#134E4A`. The surfaces come from the porcelain sky and the haze around Taipei 101 in the wallpaper. Main text reaches 17.44:1 contrast on the background. Every normal ANSI color passes the WCAG AA limit of 4.5:1.
+The surfaces come from the porcelain sky and the haze around Taipei 101 in the wallpaper, paired with weathered sea-teal accents (`#0B6E66`, `#0D897F`, `#14B8A6`). Main text reaches 14.10:1 WCAG AAA contrast on `#E8F2F1`, and every normal ANSI color clears 5.35:1 on the canvas and 4.85:1 on the top bar.
 
 Green leans toward camphor leaves, so you can tell it from the teal in a diff or a status line. Red is for errors.
 
 ### Base, surfaces, borders, and accents
 
-| Token | Role | Hex | OKLCH | Contrast on `#F0F8F7` |
+| Token | Role | Hex | OKLCH | Contrast on `#E8F2F1` |
 |---|---|---|---|---|
-| `background` | Primary surface (windows, terminal, menus) | `#F0F8F7` | `oklch(0.973 0.0086 188.1)` | 1.00:1 |
-| `lighter_background` | Porcelain card and tooltip surface | `#F7FCFB` | `oklch(0.987 0.0054 183.0)` | 1.04:1 |
-| `dark_background` | Secondary surface and frosted bar (`0.85` alpha) | `#E2F2F0` | `oklch(0.949 0.0171 187.9)` | 1.07:1 |
-| `darker_background` | Recessed girder haze surface | `#CDE7E4` | `oklch(0.908 0.0277 188.3)` | 1.21:1 |
-| `selection` | Canonical light-UI selection (`teal-200`) | `#99F6E4` | `oklch(0.910 0.0927 180.4)` | 1.17:1 |
-| `foreground` | Primary manga ink | `#0B1313` | `oklch(0.179 0.0121 196.1)` | 17.44:1 |
-| `light_foreground` | Deep teal ink (`teal-900`) | `#134E4A` | `oklch(0.386 0.0590 188.4)` | 8.79:1 |
-| `muted` | Muted labels and comments | `#3E6361` | `oklch(0.471 0.0425 191.5)` | 6.16:1 |
-| `accent` / `cyan` | Light-mode primary teal (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 5.08:1 |
-| `icon_mark` / `bright_cyan` | Canonical brand teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.47:1 |
+| `background` | Primary surface (windows, terminal, menus) | `#E8F2F1` | `oklch(0.953 0.0107 189.8)` | 1.00:1 |
+| `lighter_background` | Porcelain card and tooltip surface | `#F3FAF9` | `oklch(0.980 0.0075 186.9)` | 1.08:1 |
+| `dark_background` | Secondary surface and frosted bar (`0.85` alpha) | `#DAE8E7` | `oklch(0.920 0.0150 191.7)` | 1.10:1 |
+| `darker_background` | Recessed girder haze surface | `#C5DBD8` | `oklch(0.874 0.0239 186.9)` | 1.27:1 |
+| `selection` | Soft sea-mist selection wash | `#BEDFD9` | `oklch(0.878 0.0357 183.3)` | 1.25:1 |
+| `foreground` | Primary slate-teal ink | `#132424` | `oklch(0.245 0.0227 195.8)` | 14.10:1 |
+| `light_foreground` | Deep sea-teal ink | `#1F4745` | `oklch(0.368 0.0452 191.0)` | 9.00:1 |
+| `muted` | Muted labels and comments | `#3E5C5A` | `oklch(0.451 0.0356 190.7)` | 6.38:1 |
+| `accent` / `cyan` | Weathered sea-teal accent | `#0B6E66` | `oklch(0.486 0.0826 185.9)` | 5.35:1 |
+| `icon_mark` / `bright_cyan` | Active light-mode teal | `#0D897F` | `oklch(0.568 0.0974 185.7)` | 3.75:1 |
 | `hyprland_active_border` | Active gradient (`teal-500` to `teal-600`) | `#14B8A6` to `#0D9488` | `oklch(0.704 0.1230 182.5)` to `oklch(0.600 0.1038 184.7)` | border |
 | `hyprland_inactive_border` | Soft misty girder border | `#95B8B5` | `oklch(0.749 0.0295 190.4)` | border |
 
 ### Terminal ANSI 16 colors
 
-| Slot | Name | Hex | OKLCH | Contrast on `#F0F8F7` |
+| Slot | Name | Hex | OKLCH | Contrast on `#E8F2F1` |
 |---|---|---|---|---|
-| Black (`0`) | Manga ink | `#0B1313` | `oklch(0.179 0.0121 196.1)` | 17.44:1 |
-| Bright Black (`8`) | Deep teal ink (`teal-900`) | `#134E4A` | `oklch(0.386 0.0590 188.4)` | 8.79:1 |
-| Red (`1`) | Cel crimson | `#BE3A52` | `oklch(0.548 0.1677 14.2)` | 4.97:1 |
-| Bright Red (`9`) | Warm rose | `#D44B64` | `oklch(0.606 0.1722 13.0)` | 3.90:1 |
-| Green (`2`) | Camphor green | `#2D7B3E` | `oklch(0.519 0.1209 147.9)` | 4.85:1 |
-| Bright Green (`10`) | Bright camphor green | `#37914B` | `oklch(0.585 0.1351 148.1)` | 3.66:1 |
-| Yellow (`3`) | Weathered ochre | `#9A6208` | `oklch(0.545 0.1154 70.0)` | 4.72:1 |
-| Bright Yellow (`11`) | Girder amber | `#B8740E` | `oklch(0.617 0.1315 68.4)` | 3.51:1 |
-| Blue (`4`) | Overcast sky blue | `#1D609E` | `oklch(0.480 0.1195 250.6)` | 6.05:1 |
-| Bright Blue (`12`) | Clear steel blue | `#2574BD` | `oklch(0.549 0.1362 250.5)` | 4.52:1 |
-| Magenta (`5`) | Dusk violet | `#6E3BC4` | `oklch(0.493 0.2004 295.0)` | 6.31:1 |
-| Bright Magenta (`13`) | Soft iris | `#8552DB` | `oklch(0.566 0.1999 296.6)` | 4.61:1 |
-| Cyan (`6`) | Canonical deep teal (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 5.08:1 |
-| Bright Cyan (`14`) | Canonical active teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.47:1 |
-| White (`7`) | Slate mist | `#3E6361` | `oklch(0.471 0.0425 191.5)` | 6.16:1 |
-| Bright White (`15`) | Pale slate mist | `#5E8280` | `oklch(0.578 0.0361 191.5)` | 3.87:1 |
+| Black (`0`) | Slate-teal ink | `#132424` | `oklch(0.245 0.0227 195.8)` | 14.10:1 |
+| Bright Black (`8`) | Muted slate teal | `#3E5C5A` | `oklch(0.451 0.0356 190.7)` | 6.38:1 |
+| Red (`1`) | Cel crimson | `#AE3149` | `oklch(0.509 0.1607 14.0)` | 5.52:1 |
+| Bright Red (`9`) | Warm rose | `#C7435C` | `oklch(0.574 0.1675 13.0)` | 4.20:1 |
+| Green (`2`) | Camphor green | `#256C35` | `oklch(0.473 0.1116 148.0)` | 5.62:1 |
+| Bright Green (`10`) | Bright camphor green | `#338546` | `oklch(0.550 0.1247 148.4)` | 4.01:1 |
+| Yellow (`3`) | Weathered ochre | `#845306` | `oklch(0.486 0.1032 69.7)` | 5.71:1 |
+| Bright Yellow (`11`) | Girder amber | `#9E660F` | `oklch(0.558 0.1158 70.4)` | 4.22:1 |
+| Blue (`4`) | Overcast sky blue | `#1A568F` | `oklch(0.446 0.1113 251.0)` | 6.64:1 |
+| Bright Blue (`12`) | Clear steel blue | `#266DB0` | `oklch(0.525 0.1265 250.6)` | 4.72:1 |
+| Magenta (`5`) | Dusk violet | `#6434B3` | `oklch(0.460 0.1886 295.2)` | 6.86:1 |
+| Bright Magenta (`13`) | Soft iris | `#7B49CC` | `oklch(0.532 0.1932 296.9)` | 5.02:1 |
+| Cyan (`6`) | Deep sea teal | `#0B6E66` | `oklch(0.486 0.0826 185.9)` | 5.35:1 |
+| Bright Cyan (`14`) | Active sea teal | `#0D897F` | `oklch(0.568 0.0974 185.7)` | 3.75:1 |
+| White (`7`) | Frosted mist bar | `#DAE8E7` | `oklch(0.920 0.0150 191.7)` | 1.10:1 |
+| Bright White (`15`) | Porcelain highlight | `#F3FAF9` | `oklch(0.980 0.0075 186.9)` | 1.08:1 |
 
 ## Installation
 

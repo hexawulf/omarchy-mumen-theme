@@ -3,10 +3,10 @@
 # crisp manga-ink text, and porcelain-white glass popups.
 
 [bar]
-background = "#e2f2f0"
+background = "#dae8e7"
 background-alpha = 0.85
-text = "#0b1313"
-active = "#0d9488"
+text = "#132424"
+active = "#0b6e66"
 scale-with-font = true
 size-horizontal = 26
 size-vertical = 28
@@ -16,22 +16,22 @@ active-border = "rgba(14b8a6ee) rgba(0d9488ee) 45deg"
 active-border-foreground = "#0d9488"
 
 [controls]
-normal-color = "#0b1313"
+normal-color = "#132424"
 normal-fill-alpha = 0.04
-normal-border = "#3e6361"
+normal-border = "#3e5c5a"
 normal-border-width = 1
 normal-border-alpha = 0.35
-hover-cursor-color = "#0f766e"
+hover-cursor-color = "#0b6e66"
 hover-cursor-fill-alpha = 0.10
-hover-cursor-border = "#0d9488"
+hover-cursor-border = "#0d897f"
 hover-cursor-border-width = 1
 hover-cursor-border-alpha = 0.45
-focus-color = "#0f766e"
+focus-color = "#0b6e66"
 focus-fill-alpha = 0.12
 focus-border = "#14b8a6"
 focus-border-width = 1
 focus-border-alpha = 0.75
-selected-color = "#0f766e"
+selected-color = "#0b6e66"
 selected-fill-alpha = 0.18
 selected-border = "#0d9488"
 selected-border-width = 1
@@ -47,87 +47,87 @@ scale-with-font = true
 base-size = 12
 
 [popups]
-background = "#f0f8f7"
+background = "#e8f2f1"
 background-alpha = 0.94
-text = "#0b1313"
+text = "#132424"
 border = "hyprland.active-border"
 border-alpha = 1.0
 border-width = 1
 
 [tooltip]
-background = "#f7fcfb"
+background = "#f3faf9"
 background-alpha = 0.96
-text = "#0b1313"
+text = "#132424"
 border = "#95b8b5"
 border-alpha = 1.0
 
 [notifications]
-background = "#f0f8f7"
+background = "#e8f2f1"
 background-alpha = 0.92
-text = "#0b1313"
+text = "#132424"
 border = "#14b8a6"
 border-alpha = 0.95
 border-width = 2
-countdown = "#0d9488"
+countdown = "#0b6e66"
 
 [launcher]
-background = "#f0f8f7"
+background = "#e8f2f1"
 background-alpha = 0.94
-text = "#0b1313"
-border = "#0d9488"
+text = "#132424"
+border = "#0b6e66"
 border-alpha = 0.90
-scrim = "#0b1313"
+scrim = "#0c1818"
 scrim-alpha = 0.20
-selected-background = "#99f6e4"
-selected-background-alpha = 0.85
-selected-text = "#0b1313"
-selected-border = "#0d9488"
+selected-background = "#bedfd9"
+selected-background-alpha = 0.92
+selected-text = "#0c1818"
+selected-border = "#0b6e66"
 selected-border-alpha = 0.80
 
 [menu]
-background = "#f0f8f7"
+background = "#e8f2f1"
 background-alpha = 0.95
-text = "#0b1313"
+text = "#132424"
 border = "#95b8b5"
 border-alpha = 1.0
-scrim = "#0b1313"
+scrim = "#0c1818"
 scrim-alpha = 0.20
-selected-background = "#99f6e4"
-selected-background-alpha = 0.85
-selected-text = "#0b1313"
-selected-border = "#0d9488"
+selected-background = "#bedfd9"
+selected-background-alpha = 0.92
+selected-text = "#0c1818"
+selected-border = "#0b6e66"
 selected-border-alpha = 0.70
 
 [polkit]
-background = "#f0f8f7"
+background = "#e8f2f1"
 background-alpha = 0.96
-text = "#0b1313"
-text-error = "#be3a52"
+text = "#132424"
+text-error = "#ae3149"
 border = "hyprland.active-border"
-border-error = "#be3a52"
+border-error = "#ae3149"
 border-alpha = 1.0
-scrim = "#0b1313"
+scrim = "#0c1818"
 scrim-alpha = 0.25
-accent = "#0f766e"
+accent = "#0b6e66"
 
 [lock]
-background = "#f0f8f7"
+background = "#e8f2f1"
 background-alpha = 0.88
-text = "#0b1313"
-placeholder = "#3e6361"
-text-error = "#be3a52"
+text = "#132424"
+placeholder = "#3e5c5a"
+text-error = "#ae3149"
 border = "hyprland.active-border"
 border-active = "#14b8a6"
-border-error = "#be3a52"
+border-error = "#ae3149"
 border-alpha = 1.0
 selection = "#14b8a6"
 selection-alpha = 0.35
 
 [image-picker]
-scrim = "#0b1313"
+scrim = "#0c1818"
 scrim-alpha = 0.30
-text = "#0b1313"
-selected-border = "#0d9488"
+text = "#132424"
+selected-border = "#0b6e66"
 selected-border-alpha = 1.0
-unselected-border = "#3e6361"
+unselected-border = "#3e5c5a"
 unselected-border-alpha = 0.35
