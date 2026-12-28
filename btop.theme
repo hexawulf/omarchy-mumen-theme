@@ -33,57 +33,57 @@ theme[proc_misc]="#0b6e66"
 
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#0b6e66"
-theme[mem_box]="#256c35"
-theme[net_box]="#1a568f"
+theme[mem_box]="#2b7325"
+theme[net_box]="#2f5fae"
 theme[proc_box]="#0d897f"
 
 # Box divider line and small boxes line color
 theme[div_line]="#95b8b5"
 
 # Temperature graph color (Camphor Green -> Warm Ochre -> Crimson)
-theme[temp_start]="#2d7b3e"
-theme[temp_mid]="#b45309"
-theme[temp_end]="#be3a52"
+theme[temp_start]="#2b7325"
+theme[temp_mid]="#9c4708"
+theme[temp_end]="#931b45"
 
 # CPU graph colors (Canonical Teal -> Sky Blue -> Deep Indigo)
 theme[cpu_start]="#14b8a6"
-theme[cpu_mid]="#0f766e"
-theme[cpu_end]="#1d609e"
+theme[cpu_mid]="#0b6e66"
+theme[cpu_end]="#2f5fae"
 
 # Mem/Disk free meter
 theme[free_start]="#14b8a6"
 theme[free_mid]="#0d9488"
-theme[free_end]="#2d7b3e"
+theme[free_end]="#2b7325"
 
 # Mem/Disk cached meter
-theme[cached_start]="#1d609e"
-theme[cached_mid]="#0f766e"
-theme[cached_end]="#6e3bc4"
+theme[cached_start]="#2f5fae"
+theme[cached_mid]="#0b6e66"
+theme[cached_end]="#6127a2"
 
 # Mem/Disk available meter
-theme[available_start]="#b8740e"
-theme[available_mid]="#b45309"
-theme[available_end]="#be3a52"
+theme[available_start]="#95610c"
+theme[available_mid]="#9c4708"
+theme[available_end]="#931b45"
 
 # Mem/Disk used meter
 theme[used_start]="#0d9488"
-theme[used_mid]="#0f766e"
-theme[used_end]="#134e4a"
+theme[used_mid]="#0b6e66"
+theme[used_end]="#1f4745"
 
 # Download graph colors
 theme[download_start]="#14b8a6"
 theme[download_mid]="#0d9488"
-theme[download_end]="#1d609e"
+theme[download_end]="#2f5fae"
 
 # Upload graph colors
-theme[upload_start]="#2d7b3e"
-theme[upload_mid]="#b45309"
-theme[upload_end]="#be3a52"
+theme[upload_start]="#2b7325"
+theme[upload_mid]="#9c4708"
+theme[upload_end]="#931b45"
 
 # Process box color gradient
 theme[process_start]="#14b8a6"
-theme[process_mid]="#0f766e"
-theme[process_end]="#1d609e"
+theme[process_mid]="#0b6e66"
+theme[process_end]="#2f5fae"
 
 # Graph gradient colors (porcelain mist to deep slate-teal ink)
 theme[gradient_color_0]="#e8f2f1"

@@ -6,12 +6,12 @@ A light porcelain-teal theme for [Omarchy](https://omarchy.org/) 4.6. A faceless
 
 [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/mumen)
 
-[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-0D9488?style=flat-square&labelColor=E2F2F0)](https://omarchy.org/)
-[![Mode Light](https://img.shields.io/badge/Mode-Light-0F766E?style=flat-square&labelColor=E2F2F0)](#color-palette)
-[![Ghostty Theme](https://img.shields.io/badge/Ghostty-Theme-2D7B3E?style=flat-square&labelColor=E2F2F0)](#ghostty-theme)
-[![Fastfetch Pixel Art](https://img.shields.io/badge/Fastfetch-Pixel%20Art-B45309?style=flat-square&labelColor=E2F2F0)](#fastfetch-theme)
-[![Intro Morning Mist](https://img.shields.io/badge/Intro-Morning%20Mist-1D609E?style=flat-square&labelColor=E2F2F0)](#intro)
-[![License MIT](https://img.shields.io/badge/License-MIT-6E3BC4?style=flat-square&labelColor=E2F2F0)](LICENSE)
+[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-0D9488?style=flat-square&labelColor=DAE8E7)](https://omarchy.org/)
+[![Mode Light](https://img.shields.io/badge/Mode-Light-0B6E66?style=flat-square&labelColor=DAE8E7)](#color-palette)
+[![Ghostty Theme](https://img.shields.io/badge/Ghostty-Theme-2B7325?style=flat-square&labelColor=DAE8E7)](#ghostty-theme)
+[![Fastfetch Pixel Art](https://img.shields.io/badge/Fastfetch-Pixel%20Art-9C4708?style=flat-square&labelColor=DAE8E7)](#fastfetch-theme)
+[![Intro Morning Mist](https://img.shields.io/badge/Intro-Morning%20Mist-2F5FAE?style=flat-square&labelColor=DAE8E7)](#intro)
+[![License MIT](https://img.shields.io/badge/License-MIT-6127A2?style=flat-square&labelColor=DAE8E7)](LICENSE)
 
 </div>
 
@@ -45,9 +45,9 @@ That quiet vantage point is **無面の観測者 (*Mumen no Kansokusha*)**, the 
 
 ## Color palette
 
-The surfaces come from the porcelain sky and the haze around Taipei 101 in the wallpaper, paired with weathered sea-teal accents (`#0B6E66`, `#0D897F`, `#14B8A6`). Main text reaches 14.10:1 WCAG AAA contrast on `#E8F2F1`, and every normal ANSI color clears 5.35:1 on the canvas and 4.85:1 on the top bar.
+The surfaces come from the porcelain sky and the haze around Taipei 101 in the wallpaper, paired with weathered sea-teal accents (`#0B6E66`, `#0D897F`, `#14B8A6`). Main text reaches 14.10:1 WCAG AAA contrast on `#E8F2F1`, and every normal ANSI color clears 5.14:1 on the canvas and 4.66:1 on the top bar.
 
-Green leans toward camphor leaves, so you can tell it from the teal in a diff or a status line. Red is for errors.
+Green leans toward camphor leaves, so you can tell it from the teal in a diff or a status line. Red is darker than green, which helps in simulated red-green color blindness. Red is for errors.
 
 ### Base, surfaces, borders, and accents
 
@@ -64,7 +64,7 @@ Green leans toward camphor leaves, so you can tell it from the teal in a diff or
 | `accent` / `cyan` | Weathered sea-teal accent | `#0B6E66` | `oklch(0.486 0.0826 185.9)` | 5.35:1 |
 | `icon_mark` / `bright_cyan` | Active light-mode teal | `#0D897F` | `oklch(0.568 0.0974 185.7)` | 3.75:1 |
 | `hyprland_active_border` | Active gradient (`teal-500` to `teal-600`) | `#14B8A6` to `#0D9488` | `oklch(0.704 0.1230 182.5)` to `oklch(0.600 0.1038 184.7)` | border |
-| `hyprland_inactive_border` | Soft misty girder border | `#95B8B5` | `oklch(0.749 0.0295 190.4)` | border |
+| `hyprland_inactive_border` | Soft misty girder border | `#95B8B5` | `oklch(0.756 0.0380 190.0)` | border |
 
 ### Terminal ANSI 16 colors
 
@@ -72,15 +72,15 @@ Green leans toward camphor leaves, so you can tell it from the teal in a diff or
 |---|---|---|---|---|
 | Black (`0`) | Slate-teal ink | `#132424` | `oklch(0.245 0.0227 195.8)` | 14.10:1 |
 | Bright Black (`8`) | Muted slate teal | `#3E5C5A` | `oklch(0.451 0.0356 190.7)` | 6.38:1 |
-| Red (`1`) | Cel crimson | `#AE3149` | `oklch(0.509 0.1607 14.0)` | 5.52:1 |
-| Bright Red (`9`) | Warm rose | `#C7435C` | `oklch(0.574 0.1675 13.0)` | 4.20:1 |
-| Green (`2`) | Camphor green | `#256C35` | `oklch(0.473 0.1116 148.0)` | 5.62:1 |
-| Bright Green (`10`) | Bright camphor green | `#338546` | `oklch(0.550 0.1247 148.4)` | 4.01:1 |
-| Yellow (`3`) | Weathered ochre | `#845306` | `oklch(0.486 0.1032 69.7)` | 5.71:1 |
-| Bright Yellow (`11`) | Girder amber | `#9E660F` | `oklch(0.558 0.1158 70.4)` | 4.22:1 |
-| Blue (`4`) | Overcast sky blue | `#1A568F` | `oklch(0.446 0.1113 251.0)` | 6.64:1 |
-| Bright Blue (`12`) | Clear steel blue | `#266DB0` | `oklch(0.525 0.1265 250.6)` | 4.72:1 |
-| Magenta (`5`) | Dusk violet | `#6434B3` | `oklch(0.460 0.1886 295.2)` | 6.86:1 |
+| Red (`1`) | Cel crimson | `#931B45` | `oklch(0.440 0.1561 6.2)` | 7.41:1 |
+| Bright Red (`9`) | Warm rose | `#B8325C` | `oklch(0.532 0.1719 6.5)` | 5.04:1 |
+| Green (`2`) | Camphor green | `#2B7325` | `oklch(0.493 0.1334 142.0)` | 5.14:1 |
+| Bright Green (`10`) | Bright camphor green | `#3B8A34` | `oklch(0.564 0.1447 142.0)` | 3.78:1 |
+| Yellow (`3`) | Weathered ochre | `#6F4200` | `oklch(0.423 0.0934 67.2)` | 7.50:1 |
+| Bright Yellow (`11`) | Girder amber | `#95610C` | `oklch(0.536 0.1112 71.6)` | 4.61:1 |
+| Blue (`4`) | Overcast sky blue | `#2F5FAE` | `oklch(0.495 0.1366 259.9)` | 5.46:1 |
+| Bright Blue (`12`) | Clear steel blue | `#4577C8` | `oklch(0.574 0.1366 259.6)` | 3.89:1 |
+| Magenta (`5`) | Dusk violet | `#6127A2` | `oklch(0.427 0.1843 299.9)` | 7.93:1 |
 | Bright Magenta (`13`) | Soft iris | `#7B49CC` | `oklch(0.532 0.1932 296.9)` | 5.02:1 |
 | Cyan (`6`) | Deep sea teal | `#0B6E66` | `oklch(0.486 0.0826 185.9)` | 5.35:1 |
 | Bright Cyan (`14`) | Active sea teal | `#0D897F` | `oklch(0.568 0.0974 185.7)` | 3.75:1 |
